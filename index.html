@@ -1,0 +1,673 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Balayage Hair NYC | Premier Balayage Salon Upper East Side Manhattan</title>
+<meta name="description" content="Balayage Hair NYC is a luxury balayage salon on the Upper East Side, Manhattan. Specializing in sunkissed balayage, ombre balayage, color correction, hair extensions, and precision haircuts. Call 929-214-1826."/>
+<link rel="canonical" href="http://www.honeyblisssalon.com/"/>
+<meta property="og:title" content="Balayage Hair NYC | Luxury Balayage Salon Upper East Side"/>
+<meta property="og:description" content="Experience the best balayage hair color in NYC. Located at 128 E 84th St, Upper East Side. Book your appointment today."/>
+<meta property="og:url" content="http://www.honeyblisssalon.com/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="https://s.floomby.com/uploads/s/280326/LElqh5CV.jpg?download=1&name=Screenshot-28-03-2026%2012:04:55.jpg"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Calibri',Calibri,sans-serif;font-weight:400;color:#2a1a1a;background:#fff;line-height:1.7;}
+a{text-decoration:none;color:inherit;}
+img{max-width:100%;display:block;}
+
+/* THEME COLORS
+   Primary:   #b76e79  (rose gold)
+   Light:     #e8a0a8  (blush)
+   Pale bg:   #fdf0f1  (blush white)
+   Accent bg: #f9dde0  (soft pink)
+   Dark text: #3a1a20
+   Mid text:  #6a3a42
+*/
+
+.page{display:none;}
+.page.active{display:block;}
+
+/* HEADER */
+header{position:sticky;top:0;z-index:1000;background:#fff;box-shadow:0 2px 18px rgba(183,110,121,0.1);padding:0 24px;}
+.header-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px;}
+.header-left{display:flex;align-items:center;gap:8px;font-size:15px;color:#b76e79;font-weight:600;white-space:nowrap;}
+.header-left a{display:flex;align-items:center;gap:7px;color:#b76e79;}
+.header-center nav{display:flex;gap:6px;align-items:center;}
+.header-center nav a{padding:8px 14px;border-radius:25px;font-size:15px;font-weight:600;color:#3a1a20;transition:background 0.2s,color 0.2s;}
+.header-center nav a:hover,.header-center nav a.active{background:linear-gradient(135deg,#b76e79,#e8a0a8);color:#fff;}
+.header-right{display:flex;align-items:center;gap:12px;}
+.header-right .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;color:#3a1a20;}
+.header-right .brand img{width:52px;height:52px;border-radius:10px;object-fit:contain;background:#fff;border:2px solid #b76e79;box-shadow:0 2px 10px rgba(183,110,121,0.3);}
+.btn-book{background:linear-gradient(135deg,#b76e79,#e8a0a8);color:#fff;padding:10px 20px;border-radius:25px;font-weight:700;font-size:14px;border:none;cursor:pointer;transition:opacity 0.2s;white-space:nowrap;}
+.btn-book:hover{opacity:0.88;}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,#fdf0f1 0%,#f9dde0 60%,#f2c8cc 100%);padding:90px 24px 80px;text-align:center;}
+.hero h1{font-size:clamp(2rem,5vw,3.4rem);font-weight:700;color:#3a1a20;margin-bottom:18px;line-height:1.2;}
+.hero h1 span{background:linear-gradient(135deg,#b76e79,#e8a0a8);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+.hero p{font-size:clamp(1rem,2.2vw,1.2rem);max-width:680px;margin:0 auto 32px;color:#6a3a42;font-weight:400;}
+.hero-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+.btn-primary{background:linear-gradient(135deg,#b76e79,#e8a0a8);color:#fff;padding:14px 32px;border-radius:30px;font-weight:700;font-size:16px;transition:box-shadow 0.2s,opacity 0.2s;box-shadow:0 4px 18px rgba(183,110,121,0.35);}
+.btn-primary:hover{opacity:0.9;box-shadow:0 6px 24px rgba(183,110,121,0.5);}
+.btn-secondary{background:#fff;color:#b76e79;padding:14px 32px;border-radius:30px;font-weight:700;font-size:16px;border:2px solid #b76e79;transition:background 0.2s,color 0.2s;}
+.btn-secondary:hover{background:#b76e79;color:#fff;}
+
+/* SECTIONS */
+section{padding:72px 24px;}
+.section-inner{max-width:1200px;margin:0 auto;}
+.section-tag{display:inline-block;background:linear-gradient(135deg,#b76e79,#e8a0a8);color:#fff;padding:5px 18px;border-radius:20px;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:14px;}
+.section-title{font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:700;color:#3a1a20;margin-bottom:14px;}
+.section-sub{font-size:1.05rem;color:#6a3a42;max-width:620px;font-weight:400;}
+
+/* CARDS */
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;margin-top:44px;}
+.card{background:#fff;border-radius:20px;box-shadow:0 4px 24px rgba(183,110,121,0.1);overflow:hidden;transition:transform 0.2s,box-shadow 0.2s;}
+.card:hover{transform:translateY(-4px);box-shadow:0 8px 32px rgba(183,110,121,0.18);}
+.card img{width:100%;height:210px;object-fit:cover;}
+.card-body{padding:22px;}
+.card-body h3{font-size:1.15rem;font-weight:700;color:#3a1a20;margin-bottom:8px;}
+.card-body p{font-size:0.97rem;color:#6a3a42;font-weight:400;margin-bottom:14px;}
+.card-body a{display:inline-block;background:linear-gradient(135deg,#b76e79,#e8a0a8);color:#fff;padding:8px 20px;border-radius:20px;font-size:14px;font-weight:700;transition:opacity 0.2s;cursor:pointer;}
+.card-body a:hover{opacity:0.88;}
+
+/* FEATURES */
+.features{background:linear-gradient(135deg,#fdf0f1,#f9dde0);padding:52px 24px;}
+.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;max-width:1100px;margin:0 auto;}
+.feature-item{text-align:center;padding:24px 16px;background:#fff;border-radius:16px;box-shadow:0 2px 12px rgba(183,110,121,0.08);}
+.feature-item svg{margin:0 auto 12px;}
+.feature-item h4{font-size:1rem;font-weight:700;color:#3a1a20;margin-bottom:6px;}
+.feature-item p{font-size:0.9rem;color:#6a3a42;font-weight:400;}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-top:44px;}
+.about-img img{border-radius:20px;box-shadow:0 6px 30px rgba(183,110,121,0.15);width:100%;height:420px;object-fit:cover;}
+.about-text h2{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700;color:#3a1a20;margin-bottom:18px;}
+.about-text p{font-size:1rem;color:#6a3a42;font-weight:400;margin-bottom:14px;}
+
+/* FAQ */
+.faq-section{background:#fdf0f1;padding:60px 24px;}
+.faq-list{max-width:820px;margin:32px auto 0;}
+.faq-item{background:#fff;border-radius:14px;margin-bottom:14px;box-shadow:0 2px 10px rgba(183,110,121,0.08);overflow:hidden;}
+.faq-q{padding:18px 22px;font-weight:700;color:#3a1a20;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-size:1rem;}
+.faq-q svg{flex-shrink:0;transition:transform 0.3s;}
+.faq-item.open .faq-q svg{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 22px 18px;color:#6a3a42;font-size:0.97rem;font-weight:400;}
+.faq-item.open .faq-a{display:block;}
+
+/* SERVICES */
+.service-block{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center;margin-bottom:70px;padding-bottom:70px;border-bottom:1px solid #f2c8cc;}
+.service-block:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0;}
+.service-block.reverse .service-img{order:2;}
+.service-block.reverse .service-text{order:1;}
+.service-img img{border-radius:18px;box-shadow:0 4px 22px rgba(183,110,121,0.12);width:100%;height:340px;object-fit:cover;}
+.service-text h2{font-size:1.5rem;font-weight:700;color:#3a1a20;margin-bottom:14px;}
+.service-text p{font-size:1rem;color:#6a3a42;font-weight:400;margin-bottom:20px;}
+.service-text a{display:inline-block;background:linear-gradient(135deg,#b76e79,#e8a0a8);color:#fff;padding:11px 26px;border-radius:25px;font-weight:700;font-size:15px;transition:opacity 0.2s;cursor:pointer;}
+.service-text a:hover{opacity:0.88;}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;margin-top:44px;}
+.contact-form{background:#fff;border-radius:20px;box-shadow:0 4px 22px rgba(183,110,121,0.1);padding:36px;}
+.contact-form h3{font-size:1.3rem;font-weight:700;color:#3a1a20;margin-bottom:22px;}
+.form-group{margin-bottom:18px;}
+.form-group label{display:block;font-size:14px;font-weight:700;color:#3a1a20;margin-bottom:6px;}
+.form-group input,.form-group textarea,.form-group select{width:100%;padding:12px 16px;border:1.5px solid #f2c8cc;border-radius:10px;font-family:Calibri,sans-serif;font-size:15px;color:#2a1a1a;outline:none;transition:border-color 0.2s;}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:#b76e79;}
+.form-group textarea{resize:vertical;min-height:120px;}
+.btn-submit{width:100%;background:linear-gradient(135deg,#b76e79,#e8a0a8);color:#fff;padding:14px;border:none;border-radius:25px;font-family:Calibri,sans-serif;font-size:16px;font-weight:700;cursor:pointer;transition:opacity 0.2s;}
+.btn-submit:hover{opacity:0.88;}
+.contact-info{display:flex;flex-direction:column;gap:20px;}
+.info-card{background:#fff;border-radius:16px;box-shadow:0 2px 14px rgba(183,110,121,0.08);padding:22px;display:flex;align-items:flex-start;gap:14px;}
+.info-icon{width:44px;height:44px;background:linear-gradient(135deg,#b76e79,#e8a0a8);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.info-text h4{font-weight:700;color:#3a1a20;font-size:15px;margin-bottom:4px;}
+.info-text p,.info-text a{font-size:14px;color:#6a3a42;font-weight:400;}
+.map-wrap{border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(183,110,121,0.12);margin-top:28px;}
+.map-wrap iframe{width:100%;display:block;}
+
+/* FOOTER */
+footer{background:#2a0e14;color:#d4a0a8;padding:56px 24px 0;}
+.footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:40px;}
+.footer-brand img{width:64px;height:64px;border-radius:10px;object-fit:contain;background:#3a1a20;border:2px solid #b76e79;box-shadow:0 2px 12px rgba(183,110,121,0.3);margin-bottom:14px;}
+.footer-brand h3{font-size:1.1rem;font-weight:700;color:#fff;margin-bottom:10px;}
+.footer-brand p{font-size:14px;color:#a87080;font-weight:400;line-height:1.6;}
+.footer-col h4{font-size:15px;font-weight:700;color:#fff;margin-bottom:16px;}
+.footer-col ul{list-style:none;}
+.footer-col ul li{margin-bottom:10px;}
+.footer-col ul li a{font-size:14px;color:#a87080;transition:color 0.2s;cursor:pointer;}
+.footer-col ul li a:hover{color:#e8a0a8;}
+.footer-contact p{font-size:14px;color:#a87080;margin-bottom:10px;display:flex;align-items:center;gap:8px;}
+.footer-bottom{max-width:1200px;margin:32px auto 0;border-top:1px solid #3a1a20;padding:20px 0;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#7a5058;flex-wrap:wrap;gap:10px;}
+
+/* FLOATING CALL */
+.float-call{position:fixed;bottom:28px;right:28px;z-index:2000;background:linear-gradient(135deg,#b76e79,#e8a0a8);color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(183,110,121,0.5);transition:transform 0.2s;}
+.float-call:hover{transform:scale(1.1);}
+
+/* VALUE CARDS */
+.value-card{background:linear-gradient(135deg,#fdf0f1,#f9dde0);border-radius:20px;padding:32px;box-shadow:0 2px 14px rgba(183,110,121,0.08);}
+.value-card h3{font-weight:700;color:#3a1a20;font-size:1.1rem;margin-bottom:10px;}
+.value-card p{color:#6a3a42;font-weight:400;font-size:0.97rem;}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .about-grid,.service-block,.contact-grid,.footer-inner{grid-template-columns:1fr;}
+  .service-block.reverse .service-img,.service-block.reverse .service-text{order:unset;}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:640px){
+  .header-left{display:none;}
+  .header-center nav a{padding:7px 10px;font-size:13px;}
+  .footer-inner{grid-template-columns:1fr;}
+  .hero{padding:60px 16px 50px;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="header-left">
+      <a href="tel:+19292141826">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#b76e79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.07 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92v2z"/></svg>
+        929-214-1826
+      </a>
+    </div>
+    <div class="header-center">
+      <nav>
+        <a href="#home" class="nav-link active" onclick="showPage('home',this)">Home</a>
+        <a href="#about" class="nav-link" onclick="showPage('about',this)">About</a>
+        <a href="#services" class="nav-link" onclick="showPage('services',this)">Services</a>
+        <a href="#contact" class="nav-link" onclick="showPage('contact',this)">Contact</a>
+      </nav>
+    </div>
+    <div class="header-right">
+      <div class="brand">
+        <img src="https://s.floomby.com/uploads/s/280326/LElqh5CV.jpg?download=1&name=Screenshot-28-03-2026%2012:04:55.jpg" alt="Balayage Hair NYC Logo"/>
+        Balayage Hair NYC
+      </div>
+      <button class="btn-book" onclick="showPage('contact',null)">Book Appointment</button>
+    </div>
+  </div>
+</header>
+
+<a href="tel:+19292141826" class="float-call" aria-label="Call Now">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.07 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92v2z"/></svg>
+</a>
+
+<!-- HOME -->
+<div id="page-home" class="page active">
+  <div class="hero">
+    <p style="font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#b76e79;margin-bottom:10px;">Upper East Side, Manhattan, NY</p>
+    <h1>New York City's Premier<br/><span>Balayage Salon</span></h1>
+    <p>Experience transformative balayage hair color crafted by expert stylists in the heart of the Upper East Side. From sunkissed balayage to full color correction, we bring out your most beautiful self.</p>
+    <div class="hero-btns">
+      <a class="btn-primary" onclick="showPage('contact',null)" style="cursor:pointer;">Book Your Appointment</a>
+      <a class="btn-secondary" onclick="showPage('services',null)" style="cursor:pointer;">Explore Services</a>
+    </div>
+  </div>
+
+  <div class="features">
+    <div class="features-grid">
+      <div class="feature-item">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#b76e79" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <h4>Expert Balayage Specialists</h4>
+        <p>Our team are certified balayage specialists with years of experience creating dimensional, natural-looking color.</p>
+      </div>
+      <div class="feature-item">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#b76e79" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        <h4>Flexible Scheduling</h4>
+        <p>Book appointments that fit your lifestyle. We offer convenient hours to suit busy New Yorkers.</p>
+      </div>
+      <div class="feature-item">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#b76e79" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+        <h4>Luxury Salon Experience</h4>
+        <p>Enjoy a premium, relaxing environment with personalized consultations and top-tier products.</p>
+      </div>
+      <div class="feature-item">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#b76e79" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+        <h4>Trusted by Manhattan Clients</h4>
+        <p>Hundreds of satisfied clients across the Upper East Side trust us for their hair color and styling needs.</p>
+      </div>
+    </div>
+  </div>
+
+  <section style="background:#fff;">
+    <div class="section-inner">
+      <div style="text-align:center;margin-bottom:10px;"><span class="section-tag">What We Do</span></div>
+      <h2 class="section-title" style="text-align:center;">Signature Services at Balayage Hair NYC</h2>
+      <p class="section-sub" style="text-align:center;margin:0 auto;">From sunkissed balayage to full keratin treatments, we offer a complete menu of hair services tailored to your unique needs and style goals.</p>
+      <div class="cards-grid">
+        <div class="card">
+          <img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_5_hair_salon_new_york.jpg" alt="Balayage Hair Color New York"/>
+          <div class="card-body">
+            <h3>Sunkissed Balayage</h3>
+            <p>Our signature balayage technique delivers gorgeous, natural-looking highlights that grow out beautifully without harsh lines.</p>
+            <a onclick="showPage('services',null)">Learn More</a>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_6_hair_salon_new_york.jpg" alt="Ombre Balayage Manhattan"/>
+          <div class="card-body">
+            <h3>Ombre Balayage</h3>
+            <p>A seamless gradient from root to tip, blending your natural base with soft, sun-kissed tones for a modern, effortless look.</p>
+            <a onclick="showPage('services',null)">Learn More</a>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_7_hair_salon_new_york.jpg" alt="Color Correction NYC"/>
+          <div class="card-body">
+            <h3>Color Correction</h3>
+            <p>Our expert colorists specialize in fixing previous color mishaps, restoring vibrancy and health to damaged or uneven hair.</p>
+            <a onclick="showPage('services',null)">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:linear-gradient(135deg,#fdf0f1,#f9dde0);">
+    <div class="section-inner">
+      <div class="about-grid">
+        <div>
+          <span class="section-tag">About Us</span>
+          <h2 class="section-title">Your Destination for Expert Balayage in Manhattan</h2>
+          <p style="color:#6a3a42;">Balayage Hair NYC is a top-rated balayage salon on the Upper East Side, dedicated to delivering exceptional hair color and styling in a welcoming, luxurious environment. Our passionate team of professional hairstylists brings artistry and technical skill together for results you will love.</p>
+          <p style="color:#6a3a42;">We specialize in balayage hair color, ombre balayage, root touch ups, and a full range of hair services from keratin treatments to precision haircuts. Whether you are a first-time client or a longtime regular, we treat every visit as an opportunity to help you look and feel your absolute best.</p>
+          <a class="btn-primary" onclick="showPage('about',null)" style="display:inline-block;margin-top:8px;cursor:pointer;">Our Story</a>
+        </div>
+        <div class="about-img">
+          <img src="https://s.floomby.com/uploads/s/280326/Y9xIhtpn.jpg?download=1&name=Screenshot-28-03-2026%2012:48:32.jpg" alt="Luxury Hair Salon Upper East Side Manhattan"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff;">
+    <div class="section-inner" style="text-align:center;">
+      <span class="section-tag">Visit Us</span>
+      <h2 class="section-title">Located in the Heart of the Upper East Side</h2>
+      <p class="section-sub" style="margin:0 auto 32px;">Find us at 128 E 84th St, New York, NY 10028. Conveniently located in one of Manhattan's most vibrant neighborhoods.</p>
+      <div style="display:flex;gap:28px;justify-content:center;flex-wrap:wrap;margin-bottom:44px;">
+        <div style="display:flex;align-items:center;gap:10px;font-size:15px;color:#6a3a42;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#b76e79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          128 E 84th St, New York, NY 10028
+        </div>
+        <div style="display:flex;align-items:center;gap:10px;font-size:15px;color:#6a3a42;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#b76e79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.07 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92v2z"/></svg>
+          <a href="tel:+19292141826" style="color:#6a3a42;">929-214-1826</a>
+        </div>
+      </div>
+      <a class="btn-primary" onclick="showPage('contact',null)" style="cursor:pointer;">Get Directions and Book</a>
+    </div>
+  </section>
+</div>
+
+<!-- ABOUT -->
+<div id="page-about" class="page">
+  <div class="hero" style="padding:70px 24px 60px;">
+    <span class="section-tag">About Us</span>
+    <h1 style="font-size:clamp(1.8rem,4vw,3rem);">The Story Behind <span>Balayage Hair NYC</span></h1>
+    <p>A passionate team of professional hairstylists dedicated to transformative balayage color and luxury hair care in Manhattan.</p>
+  </div>
+
+  <section style="background:#fff;">
+    <div class="section-inner">
+      <div class="about-grid">
+        <div class="about-img">
+          <img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_1_hair_salon_new_york.jpg" alt="Professional Balayage Stylist Manhattan"/>
+        </div>
+        <div class="about-text">
+          <span class="section-tag">Our Mission</span>
+          <h2>Born from a Passion for Beautiful Hair</h2>
+          <p>Balayage Hair NYC was founded with one simple goal: to provide the people of New York City with world-class balayage hair color and professional hair care in a space that feels as premium as the results. Situated on the Upper East Side at 128 E 84th St, our salon has become a trusted destination for clients seeking expert balayage specialists who truly understand the art of dimensional color.</p>
+          <p>The name says it all. Balayage is not just a technique we offer; it is the heart of everything we do. Our team of experienced stylists has mastered the free-hand painting method that creates the most natural, sunkissed balayage results. Whether you dream of soft caramel highlights, bold blonde dimension, or a subtle ombre balayage that melts from your roots, we bring those visions to life with precision and care.</p>
+          <p>We serve clients across Manhattan and beyond, from the Upper East Side and the Upper West Side to Midtown and downtown neighborhoods. Our reputation is built on consistency, creativity, and a genuine commitment to the health and beauty of every client's hair.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:linear-gradient(135deg,#fdf0f1,#f9dde0);">
+    <div class="section-inner">
+      <div style="text-align:center;margin-bottom:10px;"><span class="section-tag">Why Choose Us</span></div>
+      <h2 class="section-title" style="text-align:center;">What Makes Balayage Hair NYC Different</h2>
+      <div style="max-width:880px;margin:32px auto 0;">
+        <p style="color:#6a3a42;margin-bottom:16px;">At Balayage Hair NYC, we believe great hair starts with a great consultation. Before we ever touch your hair, we take the time to understand your lifestyle, your natural hair color, your skin tone, and the results you want to achieve.</p>
+        <p style="color:#6a3a42;margin-bottom:16px;">Our stylists are not just technically trained; they are artists. Each member of our team has a deep understanding of balayage hair styles, color theory, and the latest trends in dimensional color and modern haircut techniques.</p>
+        <p style="color:#6a3a42;margin-bottom:16px;">We are proud to offer a complete menu of services beyond balayage, including root touch ups, hair extensions, blowout styling, precision hair cutting, and hair smoothing treatments.</p>
+        <p style="color:#6a3a42;">Our Upper East Side location offers easy access for clients throughout Manhattan, and our welcoming, modern space is designed to make your visit a true luxury salon experience from the moment you walk through the door.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff;">
+    <div class="section-inner">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;">
+        <div class="value-card">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#b76e79" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:14px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <h3>Certified Specialists</h3>
+          <p>Every stylist is a certified balayage specialist with ongoing education in the latest color techniques and hair care innovations.</p>
+        </div>
+        <div class="value-card">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#b76e79" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:14px;"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          <h3>Personalized Consultations</h3>
+          <p>We never rush. Every client receives a thorough consultation to ensure your hair color and style perfectly reflects your personality.</p>
+        </div>
+        <div class="value-card">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#b76e79" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:14px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <h3>Premium Hair Products</h3>
+          <p>We use only the finest professional hair care and color products chosen for their performance, safety, and ability to keep your hair healthy.</p>
+        </div>
+        <div class="value-card">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#b76e79" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:14px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <h3>Prime Manhattan Location</h3>
+          <p>Located at 128 E 84th St on the Upper East Side, our salon is easily accessible and offers a serene escape from the busy city streets.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="faq-section">
+    <div class="section-inner" style="text-align:center;">
+      <span class="section-tag">FAQs</span>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-sub" style="margin:0 auto;">Everything you need to know about our services, processes, and what to expect at Balayage Hair NYC.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">What is balayage and how is it different from traditional highlights?
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#b76e79" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </div>
+        <div class="faq-a">Balayage is a free-hand hair painting technique that creates soft, natural-looking highlights without the use of foils. Unlike traditional highlights, which create uniform stripes of color, balayage produces a dimensional, sunkissed effect that blends seamlessly with your natural hair and grows out with minimal upkeep.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">How long does a balayage appointment take?
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#b76e79" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </div>
+        <div class="faq-a">On average, you can expect to spend between two and a half to four hours in the salon. The duration depends on the length and thickness of your hair, the complexity of your desired result, and whether additional services are included. We will give you a more specific time estimate during your consultation.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">How do I maintain my balayage at home?
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#b76e79" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </div>
+        <div class="faq-a">We recommend using sulfate-free, color-safe shampoo and conditioner, a weekly deep conditioning treatment, and a UV-protectant hair product. We will always provide personalized at-home care advice at the end of your appointment.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Can balayage work on dark hair?
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#b76e79" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </div>
+        <div class="faq-a">Absolutely. Balayage looks stunning on all hair colors, including dark brown and black hair. On darker hair, balayage creates a beautiful contrast with warm caramel, chestnut, or golden tones that look natural and dimensional.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Do you offer services for men?
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#b76e79" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </div>
+        <div class="faq-a">Yes, we welcome clients of all genders. Our salon offers men's haircuts, precision hair cutting, root touch ups, and color services for men who want to add dimension or coverage.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">What is color correction and how do I know if I need it?
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#b76e79" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </div>
+        <div class="faq-a">Color correction addresses uneven, brassy, or damaged hair color caused by previous coloring or box dye. Signs you might need it include patchy color, excessive brassiness, or hair that has been over-processed. Our specialists will assess your hair and create a custom plan.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<div id="page-services" class="page">
+  <div class="hero" style="padding:70px 24px 60px;">
+    <span class="section-tag">Our Services</span>
+    <h1 style="font-size:clamp(1.8rem,4vw,3rem);">Complete Hair Services in <span>Manhattan</span></h1>
+    <p>From expert balayage techniques to precision cuts and luxurious treatments, we offer everything you need for healthy, beautiful hair.</p>
+  </div>
+
+  <section style="background:#fff;">
+    <div class="section-inner">
+
+      <div class="service-block">
+        <div class="service-img"><img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_2_hair_salon_new_york.jpg" alt="Sunkissed Balayage New York City"/></div>
+        <div class="service-text">
+          <h2>Sunkissed Balayage</h2>
+          <p>Our signature sunkissed balayage uses an expert free-hand painting technique to create soft, natural-looking highlights that mimic the effect of sun-lightened hair. The result is a dimensional, lived-in color that flatters all skin tones and hair textures. Unlike foil highlights, balayage grows out gracefully, meaning you can enjoy your gorgeous color with less frequent maintenance appointments. Whether you want subtle warmth or a bold, bright effect, our balayage hair color is fully customized to suit your vision.</p>
+          <a onclick="showPage('contact',null)">Book Sunkissed Balayage</a>
+        </div>
+      </div>
+
+      <div class="service-block reverse">
+        <div class="service-img"><img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_3_hair_salon_new_york.jpg" alt="Ombre Balayage Upper East Side"/></div>
+        <div class="service-text">
+          <h2>Ombre Balayage</h2>
+          <p>Ombre balayage combines the smooth color gradient of ombre with the natural blending technique of balayage. The result is a seamless transition from your darker roots to a lighter, brighter length and ends, creating a flowing, dimensional look that is both modern and timeless. Our ombre balayage specialists carefully control the depth of the contrast and the placement of the color fade to create a result that is completely personalized to your style.</p>
+          <a onclick="showPage('contact',null)">Book Ombre Balayage</a>
+        </div>
+      </div>
+
+      <div class="service-block">
+        <div class="service-img"><img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_4_hair_salon_new_york.jpg" alt="Balayage Highlights Manhattan NY"/></div>
+        <div class="service-text">
+          <h2>Balayage Highlights and Hair Coloring</h2>
+          <p>Beyond balayage, we offer a full range of hair coloring services including traditional highlights, full color, partial color, and NY balayage highlights. Whether you are looking for a fresh, all-over color or a precise placement of highlights to frame your face and add dimension, our colorists have the skill and experience to deliver exceptional results across a wide spectrum of tones.</p>
+          <a onclick="showPage('contact',null)">Book Hair Coloring</a>
+        </div>
+      </div>
+
+      <div class="service-block reverse">
+        <div class="service-img"><img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/12/air-removebg-preview.png" alt="Root Touch Up NYC"/></div>
+        <div class="service-text">
+          <h2>Root Touch Up and Blonde Specialist Services</h2>
+          <p>Keeping your color looking fresh between full balayage appointments is easy with our professional root touch up service. Our blonde specialist team is skilled at maintaining seamless, natural-looking regrowth. We also offer root smudging and shadow root techniques to soften the line of demarcation for a more low-maintenance look. Regular root touch ups keep your color vibrant and polished every day.</p>
+          <a onclick="showPage('contact',null)">Book Root Touch Up</a>
+        </div>
+      </div>
+
+      <div class="service-block">
+        <div class="service-img"><img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/12/air2-removebg-preview.png" alt="Women's Haircut Upper East Side Manhattan"/></div>
+        <div class="service-text">
+          <h2>Women's Haircut and Haircut and Style</h2>
+          <p>A great haircut is the foundation of beautiful hair. Our stylists are experts in precision hair cutting, crafting shapes and styles that complement your face structure, hair type, and lifestyle. Whether you want a classic long layer cut, a chic lob, a modern bob, or something completely unique, we bring skill and creativity to every appointment, finishing with a professional blowout and style.</p>
+          <a onclick="showPage('contact',null)">Book Women's Haircut</a>
+        </div>
+      </div>
+
+      <div class="service-block reverse">
+        <div class="service-img"><img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/12/Balayage-removebg-preview.png" alt="Men's Haircut Manhattan NY"/></div>
+        <div class="service-text">
+          <h2>Men's Haircut</h2>
+          <p>Our men's haircut service combines modern styling with precise technical skill to create clean, sharp, and contemporary looks for every man. From classic cuts to current modern haircut trends, our stylists listen to exactly what you want and execute it with care. Men's haircuts at Balayage Hair NYC are a true grooming experience, delivered in a welcoming, premium environment on the Upper East Side.</p>
+          <a onclick="showPage('contact',null)">Book Men's Haircut</a>
+        </div>
+      </div>
+
+      <div class="service-block">
+        <div class="service-img"><img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/12/highlights-removebg-preview.png" alt="Blowout Styling NYC"/></div>
+        <div class="service-text">
+          <h2>Blowout Styling</h2>
+          <p>Our professional blowout styling service transforms your hair into a smooth, voluminous, and perfectly polished look that lasts for days. Whether you prefer a sleek straight finish, bouncy waves, or a full-volume blowout, our stylists use professional tools and techniques to deliver salon-quality results. A blowout is a perfect pick-me-up before a big event or simply a day when you want to feel your most confident.</p>
+          <a onclick="showPage('contact',null)">Book Blowout Styling</a>
+        </div>
+      </div>
+
+      <div class="service-block reverse">
+        <div class="service-img"><img src="https://s.floomby.com/uploads/s/280326/qGpkOgLD.jpg?download=1&name=Screenshot-28-03-2026%2012:47:27.jpg" alt="Color Correction Manhattan NYC"/></div>
+        <div class="service-text">
+          <h2>Color Correction</h2>
+          <p>Color correction is one of the most technically demanding services in hair care, and it is one where our expertise truly shines. If you are dealing with unwanted brassiness, uneven tones, over-processing from box dye, or a previous color that simply did not turn out as planned, our color correction specialists will create a customized plan to restore your hair to a beautiful, balanced state. Healthy hair care is always our priority.</p>
+          <a onclick="showPage('contact',null)">Book Color Correction</a>
+        </div>
+      </div>
+
+      <div class="service-block">
+        <div class="service-img"><img src="https://s.floomby.com/uploads/s/280326/9Rh8T9yF.jpg?download=1&name=Screenshot-28-03-2026%2012:47:53.jpg" alt="Gloss and Toner Treatment NYC"/></div>
+        <div class="service-text">
+          <h2>Gloss and Toner</h2>
+          <p>A gloss and toner treatment is the finishing touch that elevates any color service from great to extraordinary. Toners neutralize unwanted brassy or yellow tones while adding shine and depth, while a gloss treatment coats the hair shaft to enhance luminosity and smoothness. This service is an excellent add-on after balayage or highlights, but can also be used as a standalone service to refresh the vibrancy of your existing color.</p>
+          <a onclick="showPage('contact',null)">Book Gloss and Toner</a>
+        </div>
+      </div>
+
+      <div class="service-block reverse">
+        <div class="service-img"><img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_8_hair_salon_new_york.jpg" alt="Hair Extensions NYC Upper East Side"/></div>
+        <div class="service-text">
+          <h2>Hair Extensions</h2>
+          <p>Our hair extensions service offers a transformative solution for clients who want to add length, volume, or both. We work with high-quality, natural-looking extensions that blend seamlessly with your own hair. Our stylists are trained in multiple application methods and source extensions that match your color perfectly, including custom-colored options that complement your balayage or existing hair color.</p>
+          <a onclick="showPage('contact',null)">Book Hair Extensions</a>
+        </div>
+      </div>
+
+      <div class="service-block">
+        <div class="service-img"><img src="https://s.floomby.com/uploads/s/280326/hYELhzzZ.jpg?download=1&name=Screenshot-28-03-2026%2012:49:16.jpg" alt="Keratin Treatment Manhattan NY"/></div>
+        <div class="service-text">
+          <h2>Keratin Treatment and Hair Smoothing Treatment</h2>
+          <p>Transform frizzy, unruly, or chemically stressed hair with our professional keratin treatment and hair smoothing treatment services. Keratin treatments infuse the hair shaft with nourishing protein, dramatically reducing frizz, cutting down styling time, and leaving hair silky and manageable for weeks or months. All treatments are performed with your hair's long-term health in mind.</p>
+          <a onclick="showPage('contact',null)">Book Keratin Treatment</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+<!-- CONTACT -->
+<div id="page-contact" class="page">
+  <div class="hero" style="padding:70px 24px 60px;">
+    <span class="section-tag">Get in Touch</span>
+    <h1 style="font-size:clamp(1.8rem,4vw,3rem);">Book Your Appointment at <span>Balayage Hair NYC</span></h1>
+    <p>We would love to welcome you to our Upper East Side salon. Reach out to schedule your consultation or book a service today.</p>
+  </div>
+
+  <section style="background:#fff;">
+    <div class="section-inner">
+      <p style="max-width:780px;color:#6a3a42;margin-bottom:32px;font-size:1rem;">Ready to transform your hair? Whether you are booking your first balayage appointment, scheduling a precision haircut, or inquiring about one of our luxury treatments, the team at Balayage Hair NYC is here to help. We serve clients from across Manhattan, including the Upper East Side, Midtown, and beyond. Use the form below or contact us directly by phone.</p>
+      <div class="contact-grid">
+        <div class="contact-form">
+          <h3>Send Us a Message</h3>
+          <div class="form-group"><label>Full Name</label><input type="text" placeholder="Your full name"/></div>
+          <div class="form-group"><label>Phone Number</label><input type="tel" placeholder="Your phone number"/></div>
+          <div class="form-group"><label>Email Address</label><input type="email" placeholder="Your email address"/></div>
+          <div class="form-group">
+            <label>Service of Interest</label>
+            <select>
+              <option>Select a service</option>
+              <option>Sunkissed Balayage</option>
+              <option>Ombre Balayage</option>
+              <option>Balayage Highlights</option>
+              <option>Root Touch Up</option>
+              <option>Women's Haircut</option>
+              <option>Men's Haircut</option>
+              <option>Blowout Styling</option>
+              <option>Color Correction</option>
+              <option>Gloss and Toner</option>
+              <option>Hair Extensions</option>
+              <option>Keratin Treatment</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Message</label><textarea placeholder="Tell us about your hair goals or any questions you have..."></textarea></div>
+          <button class="btn-submit" onclick="alert('Thank you! We will be in touch shortly.')">Send Message</button>
+        </div>
+        <div class="contact-info">
+          <div class="info-card">
+            <div class="info-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div class="info-text"><h4>Our Address</h4><p>128 E 84th St, New York, NY 10028</p><p>Upper East Side, Manhattan</p></div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.07 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92v2z"/></svg></div>
+            <div class="info-text"><h4>Phone</h4><a href="tel:+19292141826">929-214-1826</a><p style="margin-top:4px;font-size:13px;">Click to call us directly</p></div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+            <div class="info-text"><h4>Website</h4><a href="http://www.honeyblisssalon.com/" target="_blank" rel="noopener">www.honeyblisssalon.com</a></div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+            <div class="info-text"><h4>Salon Hours</h4><p>Monday - Sunday: 7:00 AM - 10:00 PM</p></div>
+          </div>
+          <div class="map-wrap">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.2651231445607!2d-73.95689949999999!3d40.7781852!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2598d3f153cc9%3A0xf679f573bbd80478!2sBalayage%20Hair%20NYC!5e0!3m2!1sen!2s!4v1774699717519!5m2!1sen!2s" width="600" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="https://s.floomby.com/uploads/s/280326/LElqh5CV.jpg?download=1&name=Screenshot-28-03-2026%2012:04:55.jpg" alt="Balayage Hair NYC Logo"/>
+      <h3>Balayage Hair NYC</h3>
+      <p>Your premier balayage salon on the Upper East Side, Manhattan. Expert balayage specialists, luxury hair color, and professional styling services tailored to you.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a onclick="showPage('home',null)">Home</a></li>
+        <li><a onclick="showPage('about',null)">About Us</a></li>
+        <li><a onclick="showPage('services',null)">Services</a></li>
+        <li><a onclick="showPage('contact',null)">Contact</a></li>
+        <li><a onclick="showPage('contact',null)">Book Appointment</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Our Services</h4>
+      <ul>
+        <li><a onclick="showPage('services',null)">Sunkissed Balayage</a></li>
+        <li><a onclick="showPage('services',null)">Ombre Balayage</a></li>
+        <li><a onclick="showPage('services',null)">Color Correction</a></li>
+        <li><a onclick="showPage('services',null)">Keratin Treatment</a></li>
+        <li><a onclick="showPage('services',null)">Hair Extensions</a></li>
+        <li><a onclick="showPage('services',null)">Precision Haircuts</a></li>
+      </ul>
+    </div>
+    <div class="footer-col footer-contact">
+      <h4>Contact Info</h4>
+      <p><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#b76e79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>128 E 84th St, New York, NY 10028</p>
+      <p><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#b76e79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.07 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92v2z"/></svg><a href="tel:+19292141826" style="color:#a87080;">929-214-1826</a></p>
+      <p><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#b76e79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="http://www.honeyblisssalon.com/" target="_blank" rel="noopener" style="color:#a87080;">www.honeyblisssalon.com</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span> Balayage Hair NYC. All rights reserved.</span>
+    <span>128 E 84th St, New York, NY 10028</span>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {"@type":"HairSalon","@id":"http://www.honeyblisssalon.com/#business","name":"Balayage Hair NYC","description":"Premier balayage salon on the Upper East Side of Manhattan.","url":"http://www.honeyblisssalon.com/","telephone":"+19292141826","image":"https://s.floomby.com/uploads/s/280326/LElqh5CV.jpg?download=1&name=Screenshot-28-03-2026%2012:04:55.jpg","address":{"@type":"PostalAddress","streetAddress":"128 E 84th St","addressLocality":"New York","addressRegion":"NY","postalCode":"10028","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":40.7781852,"longitude":-73.9568995}},
+    {"@type":"Person","name":"Balayage Hair NYC Owner","jobTitle":"Lead Balayage Specialist","worksFor":{"@id":"http://www.honeyblisssalon.com/#business"}},
+    {"@type":"Service","name":"Sunkissed Balayage","provider":{"@id":"http://www.honeyblisssalon.com/#business"}},
+    {"@type":"Service","name":"Ombre Balayage","provider":{"@id":"http://www.honeyblisssalon.com/#business"}},
+    {"@type":"Service","name":"Color Correction","provider":{"@id":"http://www.honeyblisssalon.com/#business"}},
+    {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is balayage?","acceptedAnswer":{"@type":"Answer","text":"Balayage is a free-hand hair painting technique creating soft, natural-looking highlights without foils."}},{"@type":"Question","name":"How long does balayage take?","acceptedAnswer":{"@type":"Answer","text":"Typically two and a half to four hours depending on hair and complexity."}}]}
+  ]
+}
+</script>
+
+<script>
+function showPage(id, linkEl) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('page-' + id).classList.add('active');
+  document.querySelectorAll('.nav-link').forEach(a => a.classList.remove('active'));
+  if (linkEl && linkEl.classList) {
+    linkEl.classList.add('active');
+  } else {
+    const match = document.querySelector('.nav-link[onclick*="' + id + '"]');
+    if (match) match.classList.add('active');
+  }
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function toggleFaq(el) {
+  el.parentElement.classList.toggle('open');
+}
+document.querySelectorAll('.nav-link').forEach(a => a.addEventListener('click', e => e.preventDefault()));
+</script>
+</body>
+</html>
